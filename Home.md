@@ -11,4 +11,4 @@ The centralized controller actuates on APs, controlling features such as quality
 
 [Alves, Alisson R., et al. "Um Serviço SDN para Detecção e Solução de Problemas em Redes Domésticas.". SBRC,  2016](http://ojs.sbc.org.br/index.php/wgrs/article/view/2599/2561)
 
-[Alves, Alisson R., et al. "HomeNetRescue: An SDN service for troubleshooting home networks." NOMS 2018-2018 IEEE/IFIP Network Operations and Management Symposium. IEEE, 2018.] (https://ieeexplore.ieee.org/abstract/document/8406167)
+[Alves, Alisson R., et al. "HomeNetRescue: An SDN service for troubleshooting home networks." NOMS 2018-2018 IEEE/IFIP Network Operations and Management Symposium. IEEE, 2018.](https://ieeexplore.ieee.org/abstract/document/8406167)
